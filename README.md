@@ -8,7 +8,7 @@ Turn a note into a list of tasks. Review the suggestions, edit titles or deadlin
 
 ## Demo
 
-The submission includes a separate 2 minute 6 second video, `TaskWise-Final.mp4`. The [Android walkthrough](docs/ui-ux.md#live-gemini-walkthrough) shows the same extraction flow in screenshots.
+[Watch the TaskWise demo on Google Drive (2:06)](https://drive.google.com/file/d/1LaperSGszhi5dEtAXVT-wV1BnagASOZr/view?usp=sharing) · [View the Android walkthrough in screenshots](docs/ui-ux.md#live-gemini-walkthrough)
 
 | Jump to | What to look for |
 | --- | --- |
