@@ -102,3 +102,7 @@ When finished, stop Metro and the function server with Ctrl+C in their respectiv
 - Task updates require connectivity. Unsaved drafts live in memory. Concurrent edits from different devices can overwrite one another.
 - Task counts require fetching all pages. Large lists may take longer to load.
 - Gemini can misinterpret dates or omit actions. The server allows five extraction attempts per user per rolling minute.
+
+## Development approach
+
+I used OpenAI Codex as a development assistant throughout the project, while taking responsibility for architectural decisions, implementation review, testing, and validation.
